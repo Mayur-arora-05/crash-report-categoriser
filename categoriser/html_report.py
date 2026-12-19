@@ -1,4 +1,4 @@
-"""Generate a studio-grade, interactive CrashPulse HTML dashboard.
+"""Generate an interactive CrashPulse HTML dashboard.
 
 Loads Inter + JetBrains Mono (Google Fonts) and Apache ECharts 5.5.1 (jsDelivr)
 for crisp typography and animated charts, with full inline SVG chart fallbacks

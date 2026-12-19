@@ -120,9 +120,9 @@ python scripts/evaluate.py path/to/labelled-sample.txt
 
 ## How I Used AI Tools
 
-I used an AI coding assistant (Antigravity / Gemini) to:
-- Explore the sample dataset (`labelled-sample.txt` and `reports-week1..4.txt`) to spot messy input patterns, colliding frames, and cross-release renames.
-- Help draft and refine the parser, two-stage grouping engine, SQLite store, CLI, offline HTML report exporter, `pytest` suite, and documentation.
-- Run adversarial checks and verify outputs (catching empty-ID report headers, `jdk.` stdlib filtering, `Case 4` moved-package false merges, Python bottom-exception tracebacks, and retry-loop dampening).
+I used an AI coding assistant to speed up exploration and boilerplate:
+- Checking `labelled-sample.txt` and `reports-week1..4.txt` for messy inputs, colliding frames, and cross-release renames.
+- Drafting parts of the parser, grouping rules, SQLite queries, CLI, HTML report, tests, and docs.
+- Catching edge cases during review (empty-ID report headers, `jdk.` stdlib frames, `Case 4` false merges, Python tracebacks, and retry-loop dampening).
 
-All design decisions, grouping trade-offs, test results, and final code were reviewed and verified locally against the real dataset before submission.
+I reviewed the code, ran the test suite and benchmark locally, and verified the final numbers myself before submitting.
