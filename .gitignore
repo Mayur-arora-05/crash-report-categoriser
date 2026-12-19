@@ -1,0 +1,14 @@
+data/
+sample-data.zip
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.mp4
+*.mkv
+*.mov
+report.html
