@@ -4,6 +4,8 @@ A simple, dependency-free Python CLI that parses weekly mobile crash report file
 
 State is stored locally in SQLite (`state.db`, built into Python). It also includes an optional interactive HTML dashboard exporter (`report.html`, **Midnight / Aurora / Paper** themes, dark mode default) powered by **Inter**, **JetBrains Mono**, and **Apache ECharts** (with graceful offline fallback so it never crashes without internet).
 
+**Demo video:** [Watch walkthrough on Google Drive](https://drive.google.com/file/d/17a7JIro8cv_vFt7A30gnhU1Bpmv1ApaQ/view?usp=drivesdk) (1 min 46 sec — CLI pipeline, `ISS-007` refactor merge, `evaluate.py` benchmark, and interactive HTML dashboard).
+
 ## How It Works
 
 ```mermaid
